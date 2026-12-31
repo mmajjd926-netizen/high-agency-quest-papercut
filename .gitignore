@@ -1,0 +1,8 @@
+bin/
+out/
+orig/
+__pycache__/
+r.sh
+*.json
+publish.py
+src/check.mjs
